@@ -1,0 +1,21 @@
+# Gradle Build System
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# NeoForge/Minecraft Runtime Outputs
+run/
+runClient/
+runServer/
+runData/
+runs/
+gametests/
+*.log
+*.lck

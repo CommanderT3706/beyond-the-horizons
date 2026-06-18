@@ -1,0 +1,13 @@
+{
+  "itemGroup.beyondthehorizon": "Example Mod Tab",
+  "block.beyondthehorizon.example_block": "Example Block",
+  "item.beyondthehorizon.example_item": "Example Item",
+
+  "beyondthehorizon.configuration.title": "Beyond the Horizon Configs",
+  "beyondthehorizon.configuration.section.beyondthehorizon.common.toml": "Beyond the Horizon Configs",
+  "beyondthehorizon.configuration.section.beyondthehorizon.common.toml.title": "Beyond the Horizon Configs",
+  "beyondthehorizon.configuration.items": "Item List",
+  "beyondthehorizon.configuration.logDirtBlock": "Log Dirt Block",
+  "beyondthehorizon.configuration.magicNumberIntroduction": "Magic Number Text",
+  "beyondthehorizon.configuration.magicNumber": "Magic Number"
+}
